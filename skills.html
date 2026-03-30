@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0e0e10; /* changed */
+  color: #ffffff;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+
+/* removed nav h2 */
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #a1a1a1; /* changed */
+}
+
+nav a:hover {
+  color: #d6c3a3; /* changed */
+}
+
+nav a.active {
+  color: #d6c3a3; /* changed */
+}
+
+/* SKILLS */
+.skills-section {
+  padding: 60px;
+  text-align: center;
+}
+
+.skills-section h1 {
+  margin-bottom: 40px;
+}
+
+/* SKILL CARDS */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.skill-card {
+  width: 130px;
+  height: 110px;
+  background: #1a1a1a; /* changed */
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 15px rgba(214,195,163,0.3); /* changed */
+}
+
+.skill-card i {
+  font-size: 26px;
+  color: #d6c3a3; /* changed */
+  margin-bottom: 8px;
+}
+
+.skill-card p {
+  margin: 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <!-- removed MyPortfolio -->
+  <div></div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html" class="active">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- SKILLS -->
+<section class="skills-section">
+  <h1>Skills</h1>
+
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <i class="fab fa-html5"></i>
+      <p>HTML</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-css3-alt"></i>
+      <p>CSS</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-js"></i>
+      <p>JavaScript</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-python"></i>
+      <p>Python</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fas fa-code"></i>
+      <p>C</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fas fa-database"></i>
+      <p>SQL</p>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0e0e10; /* changed */
+  color: #ffffff;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+
+/* removed nav h2 */
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #a1a1a1; /* changed */
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #d6c3a3; /* changed */
+}
+
+nav a.active {
+  color: #d6c3a3; /* changed */
+}
+
+/* MAIN */
+.container {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* BOX */
+.box {
+  width: 420px;
+  background: #1a1a1a; /* changed */
+  padding: 30px;
+  border-radius: 12px;
+}
+
+/* HEADINGS */
+.box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #d6c3a3; /* added accent */
+}
+
+/* CONTACT ITEM */
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.contact-item i {
+  font-size: 20px;
+  color: #d6c3a3; /* changed */
+  margin-top: 5px;
+}
+
+.contact-text h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #b3b3b3; /* changed */
+}
+
+.contact-text p {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+
+/* SOCIAL */
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.social a {
+  width: 48px;
+  height: 48px;
+  background: #222222; /* changed */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d6c3a3; /* changed */
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  background: #d6c3a3; /* changed */
+  color: #000000; /* changed */
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <!-- removed MyPortfolio -->
+  <div></div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <!-- CONTACT INFO -->
+  <div class="box">
+    <h2>Contact Information</h2>
+
+    <div class="contact-item">
+      <i class="fas fa-map-marker-alt"></i>
+      <div class="contact-text">
+        <h4>Location</h4>
+        <p>Ramnagar, Vishakapatnam</p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fas fa-envelope"></i>
+      <div class="contact-text">
+        <h4>Email</h4>
+        <p>shebamadhavi23@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fas fa-phone"></i>
+      <div class="contact-text">
+        <h4>Phone</h4>
+        <p>xxxxxxxxxxx</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOLLOW ME -->
+  <div class="box">
+    <h2>Follow Me</h2>
+
+    <div class="social">
+      <a href="https://www.linkedin.com/in/sheba-madhavi-261abb348/"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/ShebaMadhavi"><i class="fab fa-github"></i></a>
+      <a href="https://www.codechef.com/users/shebamadhavi"><i class="fas fa-code"></i></a>
+      <a href="https://leetcode.com/u/Shebamadhavi/"><i class="fas fa-laptop-code"></i></a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

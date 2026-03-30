@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0e0e10;
+  color: #ffffff;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: flex-end; /* since logo removed */
+  padding: 20px 60px;
+  align-items: center;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #a1a1a1;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #d6c3a3;
+}
+
+nav a.active {
+  color: #d6c3a3;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 80px;
+}
+
+/* TEXT */
+.hero h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+/* TYPING EFFECT */
+#typing {
+  color: #d6c3a3;
+  border-right: 2px solid #d6c3a3;
+  padding-right: 5px;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* TAGLINE */
+.tagline {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #b3b3b3;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 12px 26px;
+  margin-right: 15px;
+  border-radius: 25px;
+  border: none;
+  background: #d6c3a3;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #c5ae8a;
+}
+
+.btn-outline {
+  padding: 12px 26px;
+  border-radius: 25px;
+  border: 2px solid #d6c3a3;
+  background: transparent;
+  color: #d6c3a3;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: #d6c3a3;
+  color: #000;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Hi, I'm <span id="typing"></span></h1>
+  <p class="tagline">Aspiring Software Developer</p>
+
+  <div class="buttons">
+    <a href="projects.html">
+      <button class="btn">View Projects</button>
+    </a>
+
+    <a href="resume.pdf" download>
+      <button class="btn-outline">View Resume</button>
+    </a>
+  </div>
+</div>
+
+<script>
+const text = "Elipe Sheba Madhavi";
+let index = 0;
+
+function typeEffect() {
+  if (index < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(index);
+    index++;
+    setTimeout(typeEffect, 100);
+  }
+}
+
+typeEffect();
+</script>
+
+</body>
+</html>
